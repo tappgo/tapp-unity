@@ -1,6 +1,6 @@
 {
   "name": "com.tapp.go",
-  "version": "2.3.1",
+  "version": "2.4.0",
   "displayName": "Tapp Core",
   "description": "The core of Tapp for Unity: configuration and the player's identity, shared by every Tapp product package. Install it with the products you use — com.tapp.go.liveactivities, com.tapp.go.widgets. Ships no native code: resolves the Tapp iOS SDK as a Swift package and the Tapp Android SDK from Maven Central at build time.",
   "unity": "2022.3",
@@ -22,6 +22,6 @@
   "repository": {
     "url": "https://github.com/TappRepos/TappCore-Unity",
     "type": "git",
-    "revision": "aa90f11d58e96998fc852c68c87b506236d760c3"
+    "revision": "8349a1d6bb1de9dfed9c8d4fc924f59ca07cdbe1"
   }
 }

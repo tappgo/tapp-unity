@@ -13,10 +13,11 @@ namespace TappGo.Editor
     /// <remarks>
     /// <para>
     /// These are content, not SDK behavior — a slot-machine animation or a house typeface belongs to the
-    /// host, not to Tapp (see CLAUDE.md §1). So unlike <see cref="ExtensionStaging"/>, which stages a fixed
-    /// template out of this package, this stages a variable set of files out of wherever the host put them in
-    /// their own project — <see cref="TappGoSettings.fontAnimationsFolder"/> or
-    /// <see cref="TappGoSettings.fontsFolder"/>, called once per folder.
+    /// host, not to Tapp (see .claude/rules/editor-build-hooks.md, step 4a). So unlike
+    /// <see cref="ExtensionStaging"/>, which stages a fixed template out of this package, this stages a
+    /// variable set of files out of wherever the host put them in their own project —
+    /// <see cref="TappGoSettings.fontAnimationsFolder"/> or <see cref="TappGoSettings.fontsFolder"/>, called once
+    /// per folder.
     /// </para>
     /// <para>
     /// The mask font every frame animation shares (<c>TappFrameAnimationMask.otf</c>) needs none of this — it

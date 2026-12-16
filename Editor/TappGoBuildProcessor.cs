@@ -533,8 +533,9 @@ namespace TappGo.Editor
         /// <c>Info.plist</c>.
         /// </summary>
         /// <remarks>
-        /// Content, not SDK behavior (see CLAUDE.md §1): staged from wherever the host put them in their own
-        /// project, never from this package. Both folders are optional; an unset one stages nothing.
+        /// Content, not SDK behavior (see .claude/rules/editor-build-hooks.md, step 4a): staged from wherever
+        /// the host put them in their own project, never from this package. Both folders are optional; an unset
+        /// one stages nothing.
         /// </remarks>
         /// <returns>The staged font files, relative to the project root, ready to add to the extension target.</returns>
         private static List<string> StageFontFiles(string output, string extensionName, TappGoSettings settings)

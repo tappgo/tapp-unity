@@ -24,7 +24,7 @@ callable. There is nothing to set up by hand in Xcode or Gradle.
 | Unity | 2022.3 LTS or newer |
 | Scripting backend | IL2CPP on iOS |
 | iOS deployment target | **15.0** or newer to link, **17.2** to run — below 17.2 the SDK is inert (see below) |
-| Xcode | 16.4 or newer |
+| Xcode | 26 or newer |
 | Android minimum API | **24** to link, **26** to run — below 26 the SDK is inert |
 | Network at build time | The first iOS build resolves the Swift package from GitHub; the first Android build resolves the artifact from Maven Central |
 
@@ -45,9 +45,9 @@ Add core **and each product you use** to `Packages/manifest.json`, all at the **
 ```json
 {
   "dependencies": {
-    "com.tapp.go": "https://github.com/tappgo/tapp-unity.git#v2.3.1",
-    "com.tapp.go.liveactivities": "https://github.com/tappgo/tapp-liveactivities-unity.git#v2.3.1",
-    "com.tapp.go.widgets": "https://github.com/tappgo/tapp-widgets-unity.git#v2.3.1"
+    "com.tapp.go": "https://github.com/tappgo/tapp-unity.git#v2.4.0",
+    "com.tapp.go.liveactivities": "https://github.com/tappgo/tapp-liveactivities-unity.git#v2.4.0",
+    "com.tapp.go.widgets": "https://github.com/tappgo/tapp-widgets-unity.git#v2.4.0"
   }
 }
 ```
@@ -102,7 +102,7 @@ found in each:
 ## Use
 
 **Tapp does nothing in your game until you call `Tapp.Configure()`** — no native call, no network, no
-session. Call it once at startup, or after your own login flow if Tapp should wait for it.
+session. Call it once at launch and check its result.
 
 ```csharp
 using TappGo;

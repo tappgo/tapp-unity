@@ -5,6 +5,22 @@ All notable changes to `com.tapp.go`. Follows [Semantic Versioning](https://semv
 Each entry names the **native versions it resolves** — the package's version and the SDKs' are independent,
 so every entry says exactly which binaries a build picks up.
 
+## [2.4.0] — 2026-12-16
+
+Resolves iOS `tapp-ios` v2.7.0, Android `com.tappgo` 2.5.1, contract revision 16.
+
+### Added
+
+- **The SDK sends Tapp diagnostics about its own code, so we can keep improving its reliability.**
+
+### Improved
+
+- **iOS: `Tapp.HandleUrl` returns `true` for a Live Activity's URL, even before `Tapp.Configure`.**
+
+### What to change
+
+- Build the Xcode project Unity exports with Xcode 26 or newer.
+
 ## [2.3.1] — 2026-11-17
 
 Resolves iOS `tappgo/tapp-ios` **2.5.1** and Android `com.tappgo` **2.3.1**, both released on 2026-11-17. No C# API,

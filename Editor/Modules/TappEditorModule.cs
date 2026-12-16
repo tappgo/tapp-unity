@@ -15,7 +15,9 @@ namespace TappGo.Editor.Modules
     /// </para>
     /// <para>
     /// A module registers itself from an <c>[InitializeOnLoad]</c> static constructor, through
-    /// <see cref="TappEditorModules.Register"/>.
+    /// <see cref="TappEditorModules.Register"/> — and the same constructor registers the product's runtime module
+    /// through <see cref="TappGo.Modules.TappModules.Register"/>. Why is in <see cref="TappGo.Modules.TappModule"/>'s
+    /// remarks, under "The Editor needs it registered too".
     /// </para>
     /// </remarks>
     public abstract class TappEditorModule

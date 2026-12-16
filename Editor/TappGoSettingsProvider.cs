@@ -34,8 +34,8 @@ namespace TappGo.Editor
         /// <summary>
         /// Where a fresh settings asset points <see cref="TappGoSettings.fontAnimationsFolder"/> and
         /// <see cref="TappGoSettings.fontsFolder"/> — a discoverable, host-owned home for content Tapp
-        /// doesn't ship (see CLAUDE.md §1), created alongside the asset rather than left for a host to invent
-        /// and type in by hand.
+        /// doesn't ship (see .claude/rules/editor-build-hooks.md, step 4a), created alongside the asset rather
+        /// than left for a host to invent and type in by hand.
         /// </summary>
         private const string DefaultFontAnimationsFolder = "Assets/TappAssets/FontAnimations";
         private const string DefaultFontsFolder = "Assets/TappAssets/Fonts";
