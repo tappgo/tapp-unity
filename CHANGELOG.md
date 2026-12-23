@@ -5,6 +5,10 @@ All notable changes to `com.tapp.go`. Follows [Semantic Versioning](https://semv
 Each entry names the **native versions it resolves** — the package's version and the SDKs' are independent,
 so every entry says exactly which binaries a build picks up.
 
+## [2.5.0] — 2026-12-23
+
+Resolves iOS `tapp-ios` v2.8.0, Android `com.tappgo` 2.6.0, contract revision 17.
+
 ## [2.4.0] — 2026-12-16
 
 Resolves iOS `tapp-ios` v2.7.0, Android `com.tappgo` 2.5.1, contract revision 16.
